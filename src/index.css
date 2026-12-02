@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "IBM Plex Sans Arabic", "Cairo", sans-serif;
+
+  --color-primary: #14513b;
+  --color-mint: #e8f3ee;
+  --color-surface: #fafbfa;
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-divider: #eef0ee;
+  --color-amber: #f5a524;
+  --color-danger: #d64545;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
