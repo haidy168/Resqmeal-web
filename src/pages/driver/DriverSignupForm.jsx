@@ -1,4 +1,4 @@
-import UploadBox from '../../componentes/ui/Uploadbox'
+import UploadBox from '../../componentes/ui/UploadBox'
 
 export default function DriverSignupForm() {
   return (
